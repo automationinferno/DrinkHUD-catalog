@@ -129,8 +129,10 @@ npm run check:site                    # offline site check
 
 The dry run exits non-zero when `drinks.json`, the snapshot, or both disagree with the fetched
 counts. The script writes only `drinks.json` and the snapshot; it never touches `docs/`, which is
-why `npm run build:site` follows it. To score a new drink, pick its article, add the mapping to
-the snapshot's `drinks` array (article `null` when there is none), and run the commands above.
+why `npm run build:site` follows it. To score a new drink, pick its article and add an entry
+such as `{ "id": "new_drink", "article": "Article title", "note": null }` to the snapshot's
+`drinks` array (`article: null` when there is no defensible article); `--write` fills in the
+views, months and score, and the dry run reports the new mapping until you run it.
 
 ### Limitations
 
