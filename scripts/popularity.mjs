@@ -32,6 +32,12 @@ const MAX_RETRY_DELAY_MS = 30_000;
 
 const shouldWrite = process.argv.includes("--write");
 
+const STATUS_APPLIED =
+  "Applied: drinks.json publishes the percentile scores recorded in this snapshot.";
+const STATUS_REFERENCE =
+  "Evaluated, not applied: the catalog publishes popularity 0 for every drink. " +
+  "This snapshot is the reference for a future decision.";
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /** Honour Retry-After when the API sends one, otherwise back off exponentially. */
@@ -185,6 +191,20 @@ async function main() {
     console.warn(`warning: mapping entries not in drinks.json: ${orphaned.join(", ")}`);
   }
 
+  // An all-zero catalog is a deliberate state: the scores are reference data, not published
+  // values. Do not fetch, do not fail, do not rewrite anything; --write is the opt-in.
+  const catalogIsUnrated = catalog.every((drink) => drink.popularity === 0);
+  if (!shouldWrite && catalogIsUnrated) {
+    console.log(
+      `The catalog is intentionally unrated: all ${catalog.length} drinks publish popularity 0, so the ` +
+        `pageview scores in ${path.relative(ROOT, SNAPSHOT_PATH)} are reference data, not published values.`,
+    );
+    console.log(
+      "Nothing fetched or written. Run `node scripts/popularity.mjs --write` to republish the scores deliberately.",
+    );
+    return;
+  }
+
   const articles = [...new Set(snapshot.drinks.map((drink) => drink.article).filter(Boolean))];
   console.log(
     `Fetching ${articles.length} article histories for ${snapshot.period.start} to ${snapshot.period.end} ...`,
@@ -255,6 +275,8 @@ async function main() {
   const nextMeta = {
     ...snapshot,
     retrieved: new Date().toISOString().slice(0, 10),
+    applied: true,
+    status: STATUS_APPLIED,
     scoredDrinks: rows.length - unrated,
     unratedDrinks: unrated,
   };
