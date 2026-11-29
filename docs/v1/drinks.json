@@ -3,7 +3,7 @@
     "id": "daiquiri",
     "name": "Daiquiri",
     "category": "Classic",
-    "popularity": 92,
+    "popularity": 73,
     "aliases": [],
     "modifiersSupported": [
       "frozen",
@@ -78,7 +78,7 @@
     "id": "negroni",
     "name": "Negroni",
     "category": "Classic",
-    "popularity": 93,
+    "popularity": 97,
     "aliases": [],
     "modifiersSupported": [
       "no_ice"
@@ -154,7 +154,7 @@
     "id": "whiskey_sour",
     "name": "Whiskey Sour",
     "category": "Sour",
-    "popularity": 90,
+    "popularity": 70,
     "aliases": [],
     "modifiersSupported": [
       "no_egg",
@@ -240,7 +240,7 @@
     "id": "cosmopolitan",
     "name": "Cosmopolitan",
     "category": "Contemporary Classic",
-    "popularity": 87,
+    "popularity": 77,
     "aliases": [
       "Cosmo"
     ],
@@ -322,7 +322,7 @@
     "id": "aperol_spritz",
     "name": "Aperol Spritz",
     "category": "Sparkling",
-    "popularity": 91,
+    "popularity": 88,
     "aliases": [
       "Spritz"
     ],
@@ -399,7 +399,7 @@
     "id": "moscow_mule",
     "name": "Moscow Mule",
     "category": "Highball",
-    "popularity": 89,
+    "popularity": 87,
     "aliases": [
       "Mule"
     ],
@@ -479,7 +479,7 @@
     "id": "gin_and_tonic",
     "name": "Gin & Tonic",
     "category": "Highball",
-    "popularity": 95,
+    "popularity": 58,
     "aliases": [
       "G&T"
     ],
@@ -552,7 +552,7 @@
     "id": "long_island_iced_tea",
     "name": "Long Island Iced Tea",
     "category": "Highball",
-    "popularity": 83,
+    "popularity": 98,
     "aliases": [
       "LIIT"
     ],
@@ -655,7 +655,7 @@
     "id": "pina_colada",
     "name": "Piña Colada",
     "category": "Tropical",
-    "popularity": 88,
+    "popularity": 96,
     "aliases": [
       "Pina Colada"
     ],
@@ -735,7 +735,7 @@
     "id": "tequila_sunrise",
     "name": "Tequila Sunrise",
     "category": "Tropical",
-    "popularity": 84,
+    "popularity": 47,
     "aliases": [],
     "modifiersSupported": [
       "no_grenadine"
@@ -813,7 +813,7 @@
     "id": "bloody_mary",
     "name": "Bloody Mary",
     "category": "Savory",
-    "popularity": 86,
+    "popularity": 89,
     "aliases": [
       "Red Eye"
     ],
@@ -913,7 +913,7 @@
     "id": "amaretto_sour",
     "name": "Amaretto Sour",
     "category": "Sour",
-    "popularity": 80,
+    "popularity": 30,
     "aliases": [],
     "modifiersSupported": [
       "no_egg"
@@ -997,7 +997,7 @@
     "id": "sidecar",
     "name": "Sidecar",
     "category": "Classic",
-    "popularity": 82,
+    "popularity": 54,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -1068,7 +1068,7 @@
     "id": "gimlet",
     "name": "Gimlet",
     "category": "Classic",
-    "popularity": 80,
+    "popularity": 55,
     "aliases": [],
     "modifiersSupported": [
       "vodka_base"
@@ -1142,7 +1142,7 @@
     "id": "paloma",
     "name": "Paloma",
     "category": "Classic",
-    "popularity": 85,
+    "popularity": 91,
     "aliases": [],
     "modifiersSupported": [
       "spicy",
@@ -1223,7 +1223,7 @@
     "id": "penicillin",
     "name": "Penicillin",
     "category": "Contemporary Classic",
-    "popularity": 84,
+    "popularity": 26,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -1301,7 +1301,7 @@
     "id": "espresso_martini",
     "name": "Espresso Martini",
     "category": "Contemporary Classic",
-    "popularity": 93,
+    "popularity": 76,
     "aliases": [],
     "modifiersSupported": [
       "decaf",
@@ -1381,7 +1381,7 @@
     "id": "dark_and_stormy",
     "name": "Dark & Stormy",
     "category": "Highball",
-    "popularity": 81,
+    "popularity": 62,
     "aliases": [
       "Dark and Stormy"
     ],
@@ -1458,7 +1458,7 @@
     "id": "bees_knees",
     "name": "Bee's Knees",
     "category": "Prohibition Era",
-    "popularity": 78,
+    "popularity": 17,
     "aliases": [
       "Bees Knees"
     ],
@@ -1533,7 +1533,7 @@
     "id": "aviation",
     "name": "Aviation",
     "category": "Classic",
-    "popularity": 77,
+    "popularity": 35,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -1611,7 +1611,7 @@
     "id": "sazerac",
     "name": "Sazerac",
     "category": "Classic",
-    "popularity": 83,
+    "popularity": 72,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -1768,7 +1768,7 @@
     "id": "tom_collins",
     "name": "Tom Collins",
     "category": "Highball",
-    "popularity": 81,
+    "popularity": 63,
     "aliases": [
       "Collins"
     ],
@@ -1853,7 +1853,7 @@
     "id": "bramble",
     "name": "Bramble",
     "category": "Contemporary Classic",
-    "popularity": 79,
+    "popularity": 29,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -1934,7 +1934,7 @@
     "id": "clover_club",
     "name": "Clover Club",
     "category": "Classic",
-    "popularity": 74,
+    "popularity": 14,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2012,7 +2012,7 @@
     "id": "paper_plane",
     "name": "Paper Plane",
     "category": "Contemporary Classic",
-    "popularity": 80,
+    "popularity": 48,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2085,7 +2085,7 @@
     "id": "jungle_bird",
     "name": "Jungle Bird",
     "category": "Tropical",
-    "popularity": 76,
+    "popularity": 4,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2167,7 +2167,7 @@
     "id": "last_word",
     "name": "Last Word",
     "category": "Prohibition Era",
-    "popularity": 77,
+    "popularity": 40,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2245,7 +2245,7 @@
     "id": "white_russian",
     "name": "White Russian",
     "category": "Classic",
-    "popularity": 85,
+    "popularity": 72,
     "aliases": [],
     "modifiersSupported": [
       "dairy_free"
@@ -2315,7 +2315,7 @@
     "id": "black_russian",
     "name": "Black Russian",
     "category": "Classic",
-    "popularity": 78,
+    "popularity": 44,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2377,7 +2377,7 @@
     "id": "singapore_sling",
     "name": "Singapore Sling",
     "category": "Classic",
-    "popularity": 80,
+    "popularity": 63,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2477,7 +2477,7 @@
     "id": "mai_tai",
     "name": "Mai Tai",
     "category": "Tropical",
-    "popularity": 84,
+    "popularity": 78,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2563,7 +2563,7 @@
     "id": "pisco_sour",
     "name": "Pisco Sour",
     "category": "Sour",
-    "popularity": 82,
+    "popularity": 65,
     "aliases": [],
     "modifiersSupported": [
       "no_egg"
@@ -2649,7 +2649,7 @@
     "id": "caipirinha",
     "name": "Caipirinha",
     "category": "Classic",
-    "popularity": 86,
+    "popularity": 79,
     "aliases": [],
     "modifiersSupported": [
       "frozen"
@@ -2723,7 +2723,7 @@
     "id": "vodka_martini",
     "name": "Vodka Martini",
     "category": "Classic",
-    "popularity": 88,
+    "popularity": 94,
     "aliases": [
       "Vodkatini"
     ],
@@ -2793,7 +2793,7 @@
     "id": "rob_roy",
     "name": "Rob Roy",
     "category": "Classic",
-    "popularity": 75,
+    "popularity": 36,
     "aliases": [
       "Scotch Manhattan"
     ],
@@ -2871,7 +2871,7 @@
     "id": "gibson",
     "name": "Gibson",
     "category": "Classic",
-    "popularity": 72,
+    "popularity": 33,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -2937,7 +2937,7 @@
     "id": "sex_on_the_beach",
     "name": "Sex on the Beach",
     "category": "Tropical",
-    "popularity": 83,
+    "popularity": 74,
     "aliases": [],
     "modifiersSupported": [
       "less_sweet"
@@ -3019,7 +3019,7 @@
     "id": "hurricane",
     "name": "Hurricane",
     "category": "Tropical",
-    "popularity": 78,
+    "popularity": 31,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3109,7 +3109,7 @@
     "id": "zombie",
     "name": "Zombie",
     "category": "Tiki",
-    "popularity": 73,
+    "popularity": 37,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3204,7 +3204,7 @@
     "id": "stinger",
     "name": "Stinger",
     "category": "Classic",
-    "popularity": 68,
+    "popularity": 12,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3271,7 +3271,7 @@
     "id": "southside",
     "name": "Southside",
     "category": "Classic",
-    "popularity": 71,
+    "popularity": 2,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3349,7 +3349,7 @@
     "id": "bellini",
     "name": "Bellini",
     "category": "Sparkling",
-    "popularity": 79,
+    "popularity": 53,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3412,7 +3412,7 @@
     "id": "harvey_wallbanger",
     "name": "Harvey Wallbanger",
     "category": "Highball",
-    "popularity": 68,
+    "popularity": 52,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3488,7 +3488,7 @@
     "id": "mint_julep",
     "name": "Mint Julep",
     "category": "Classic",
-    "popularity": 82,
+    "popularity": 42,
     "aliases": [
       "Julep"
     ],
@@ -3569,7 +3569,7 @@
     "id": "hugo_spritz",
     "name": "Hugo Spritz",
     "category": "Sparkling",
-    "popularity": 77,
+    "popularity": 60,
     "aliases": [
       "Hugo"
     ],
@@ -3652,7 +3652,7 @@
     "id": "boulevardier",
     "name": "Boulevardier",
     "category": "Classic",
-    "popularity": 79,
+    "popularity": 41,
     "aliases": [],
     "modifiersSupported": false,
     "ingredients": [
@@ -3725,7 +3725,7 @@
     "id": "old_fashioned",
     "name": "Old Fashioned",
     "category": "Classic",
-    "popularity": 95,
+    "popularity": 96,
     "aliases": [
       "Whisky Old Fashioned"
     ],
@@ -3802,7 +3802,7 @@
     "id": "manhattan",
     "name": "Manhattan",
     "category": "Classic",
-    "popularity": 92,
+    "popularity": 83,
     "aliases": [],
     "modifiersSupported": [
       "no_cherry"
@@ -3875,7 +3875,7 @@
     "id": "martini",
     "name": "Martini",
     "category": "Classic",
-    "popularity": 98,
+    "popularity": 94,
     "aliases": [
       "Dry Martini"
     ],
@@ -3952,7 +3952,7 @@
     "id": "mojito",
     "name": "Mojito",
     "category": "Classic",
-    "popularity": 94,
+    "popularity": 86,
     "aliases": [],
     "modifiersSupported": [
       "no_mint",
@@ -4039,7 +4039,7 @@
     "id": "margarita",
     "name": "Margarita",
     "category": "Classic",
-    "popularity": 96,
+    "popularity": 90,
     "aliases": [
       "Marg"
     ],
@@ -4179,7 +4179,7 @@
     "id": "fireball_cinnamon_whisky_shot",
     "name": "Fireball Cinnamon Whisky Shot",
     "category": "Shot",
-    "popularity": 78,
+    "popularity": 80,
     "aliases": [
       "Fireball Shot"
     ],
@@ -4240,7 +4240,7 @@
     "id": "guinness_draught",
     "name": "Guinness Draught",
     "category": "Beer",
-    "popularity": 84,
+    "popularity": 99,
     "aliases": [
       "Draught Stout"
     ],
@@ -4294,7 +4294,7 @@
     "id": "jagermeister_ice_cold_shot",
     "name": "Jägermeister Ice Cold Shot",
     "category": "Shot",
-    "popularity": 80,
+    "popularity": 100,
     "aliases": [
       "Jäger Shot"
     ],
@@ -4350,7 +4350,7 @@
     "id": "kahlua_espresso_martini",
     "name": "Kahlúa Espresso Martini",
     "category": "Cocktail",
-    "popularity": 88,
+    "popularity": 76,
     "aliases": [
       "Espresso Martini"
     ],
@@ -4429,7 +4429,7 @@
     "id": "budweiser",
     "name": "Budweiser",
     "category": "Beer",
-    "popularity": 89,
+    "popularity": 92,
     "aliases": [
       "Bud Heavy",
       "The King of Beers"
@@ -4488,7 +4488,7 @@
     "id": "bud_light",
     "name": "Bud Light",
     "category": "Beer",
-    "popularity": 94,
+    "popularity": 67,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -4545,7 +4545,7 @@
     "id": "coors_light",
     "name": "Coors Light",
     "category": "Beer",
-    "popularity": 93,
+    "popularity": 37,
     "aliases": [
       "Silver Bullet"
     ],
@@ -4604,7 +4604,7 @@
     "id": "miller_lite",
     "name": "Miller Lite",
     "category": "Beer",
-    "popularity": 92,
+    "popularity": 39,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -4661,7 +4661,7 @@
     "id": "michelob_ultra",
     "name": "Michelob Ultra",
     "category": "Beer",
-    "popularity": 91,
+    "popularity": 67,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -4718,7 +4718,7 @@
     "id": "busch_light",
     "name": "Busch Light",
     "category": "Beer",
-    "popularity": 86,
+    "popularity": 67,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -4775,7 +4775,7 @@
     "id": "natural_light",
     "name": "Natural Light",
     "category": "Beer",
-    "popularity": 83,
+    "popularity": 12,
     "aliases": [
       "Natty Light"
     ],
@@ -4834,7 +4834,7 @@
     "id": "pabst_blue_ribbon",
     "name": "Pabst Blue Ribbon",
     "category": "Beer",
-    "popularity": 84,
+    "popularity": 61,
     "aliases": [
       "PBR"
     ],
@@ -4892,7 +4892,7 @@
     "id": "miller_high_life",
     "name": "Miller High Life",
     "category": "Beer",
-    "popularity": 80,
+    "popularity": 56,
     "aliases": [
       "Champagne of Beers"
     ],
@@ -4950,7 +4950,7 @@
     "id": "yuengling_lager",
     "name": "Yuengling Traditional Lager",
     "category": "Beer",
-    "popularity": 85,
+    "popularity": 81,
     "aliases": [
       "Yuengling Lager"
     ],
@@ -5009,7 +5009,7 @@
     "id": "sam_adams_boston_lager",
     "name": "Samuel Adams Boston Lager",
     "category": "Beer",
-    "popularity": 84,
+    "popularity": 38,
     "aliases": [
       "Sam Adams Boston Lager"
     ],
@@ -5069,7 +5069,7 @@
     "id": "blue_moon_belgian_white",
     "name": "Blue Moon Belgian White",
     "category": "Beer",
-    "popularity": 86,
+    "popularity": 49,
     "aliases": [
       "Blue Moon"
     ],
@@ -5133,7 +5133,7 @@
     "id": "sierra_nevada_pale_ale",
     "name": "Sierra Nevada Pale Ale",
     "category": "Beer",
-    "popularity": 82,
+    "popularity": 23,
     "aliases": [
       "Sierra Nevada Pale"
     ],
@@ -5193,7 +5193,7 @@
     "id": "lagunitas_ipa",
     "name": "Lagunitas IPA",
     "category": "Beer",
-    "popularity": 81,
+    "popularity": 15,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -5251,7 +5251,7 @@
     "id": "shiner_bock",
     "name": "Shiner Bock",
     "category": "Beer",
-    "popularity": 80,
+    "popularity": 11,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -5309,7 +5309,7 @@
     "id": "modelo_especial",
     "name": "Modelo Especial",
     "category": "Beer",
-    "popularity": 94,
+    "popularity": 57,
     "aliases": [
       "Modelo"
     ],
@@ -5371,7 +5371,7 @@
     "id": "dos_equis_lager",
     "name": "Dos Equis Lager",
     "category": "Beer",
-    "popularity": 83,
+    "popularity": 19,
     "aliases": [
       "Dos Equis"
     ],
@@ -5433,7 +5433,7 @@
     "id": "heineken",
     "name": "Heineken",
     "category": "Beer",
-    "popularity": 90,
+    "popularity": 75,
     "aliases": [
       "Heineken Lager"
     ],
@@ -5491,7 +5491,7 @@
     "id": "stella_artois",
     "name": "Stella Artois",
     "category": "Beer",
-    "popularity": 86,
+    "popularity": 79,
     "aliases": [
       "Stella"
     ],
@@ -5549,7 +5549,7 @@
     "id": "rolling_rock",
     "name": "Rolling Rock",
     "category": "Beer",
-    "popularity": 78,
+    "popularity": 30,
     "aliases": [],
     "modifiersSupported": [
       "with_lime",
@@ -5605,7 +5605,7 @@
     "id": "vodka_soda",
     "name": "Vodka Soda",
     "category": "Highball",
-    "popularity": 96,
+    "popularity": 0,
     "aliases": [
       "Vodka Soda with Lime"
     ],
@@ -5682,7 +5682,7 @@
     "id": "rum_and_coke",
     "name": "Rum & Coke",
     "category": "Highball",
-    "popularity": 95,
+    "popularity": 45,
     "aliases": [
       "Rum Coke"
     ],
@@ -5759,7 +5759,7 @@
     "id": "jack_and_coke",
     "name": "Jack & Coke",
     "category": "Highball",
-    "popularity": 93,
+    "popularity": 16,
     "aliases": [
       "Jack Coke",
       "Jack Daniels and Coke"
@@ -5838,7 +5838,7 @@
     "id": "captain_and_coke",
     "name": "Captain & Coke",
     "category": "Highball",
-    "popularity": 88,
+    "popularity": 45,
     "aliases": [
       "Captain Coke",
       "Captain Morgan and Coke"
@@ -5917,7 +5917,7 @@
     "id": "whiskey_ginger",
     "name": "Whiskey Ginger",
     "category": "Highball",
-    "popularity": 90,
+    "popularity": 7,
     "aliases": [
       "Whiskey Ginger Ale"
     ],
@@ -5995,7 +5995,7 @@
     "id": "seven_and_seven",
     "name": "7 & 7",
     "category": "Highball",
-    "popularity": 83,
+    "popularity": 39,
     "aliases": [
       "7 and 7",
       "Seagram's 7 and 7"
@@ -6068,7 +6068,7 @@
     "id": "jameson_and_ginger",
     "name": "Jameson & Ginger",
     "category": "Highball",
-    "popularity": 86,
+    "popularity": 0,
     "aliases": [
       "Jameson Ginger",
       "Jamo and Ginger"
@@ -6146,7 +6146,7 @@
     "id": "vodka_cranberry",
     "name": "Vodka Cranberry",
     "category": "Highball",
-    "popularity": 92,
+    "popularity": 9,
     "aliases": [
       "Vod Cran",
       "Cranberry Vodka"
@@ -6224,7 +6224,7 @@
     "id": "bay_breeze",
     "name": "Bay Breeze",
     "category": "Highball",
-    "popularity": 85,
+    "popularity": 2,
     "aliases": [
       "Hawaiian Sea Breeze"
     ],
@@ -6301,7 +6301,7 @@
     "id": "sea_breeze",
     "name": "Sea Breeze",
     "category": "Highball",
-    "popularity": 84,
+    "popularity": 10,
     "aliases": [],
     "modifiersSupported": [
       "well_spirit",
@@ -6376,7 +6376,7 @@
     "id": "screwdriver",
     "name": "Screwdriver",
     "category": "Highball",
-    "popularity": 86,
+    "popularity": 54,
     "aliases": [
       "Vodka Orange"
     ],
@@ -6448,7 +6448,7 @@
     "id": "fuzzy_navel",
     "name": "Fuzzy Navel",
     "category": "Highball",
-    "popularity": 78,
+    "popularity": 5,
     "aliases": [],
     "modifiersSupported": [
       "add_vodka",
@@ -6518,7 +6518,7 @@
     "id": "vodka_lemonade",
     "name": "Vodka Lemonade",
     "category": "Highball",
-    "popularity": 90,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "well_spirit",
@@ -6589,7 +6589,7 @@
     "id": "vodka_red_bull",
     "name": "Vodka Red Bull",
     "category": "Highball",
-    "popularity": 89,
+    "popularity": 20,
     "aliases": [
       "Vodka Energy Drink"
     ],
@@ -6657,7 +6657,7 @@
     "id": "ranch_water",
     "name": "Ranch Water",
     "category": "Highball",
-    "popularity": 88,
+    "popularity": 14,
     "aliases": [],
     "modifiersSupported": [
       "blanco_tequila",
@@ -6733,7 +6733,7 @@
     "id": "tequila_soda",
     "name": "Tequila Soda",
     "category": "Highball",
-    "popularity": 87,
+    "popularity": 0,
     "aliases": [
       "Tequila Soda with Lime"
     ],
@@ -6811,7 +6811,7 @@
     "id": "gin_rickey",
     "name": "Gin Rickey",
     "category": "Highball",
-    "popularity": 73,
+    "popularity": 27,
     "aliases": [
       "Rickey"
     ],
@@ -6888,7 +6888,7 @@
     "id": "lemon_drop_martini",
     "name": "Lemon Drop Martini",
     "category": "Contemporary Classic",
-    "popularity": 90,
+    "popularity": 34,
     "aliases": [
       "Lemon Drop"
     ],
@@ -6970,7 +6970,7 @@
     "id": "dirty_martini",
     "name": "Dirty Martini",
     "category": "Classic",
-    "popularity": 91,
+    "popularity": 94,
     "aliases": [
       "Dirty Vodka Martini"
     ],
@@ -7048,7 +7048,7 @@
     "id": "french_martini",
     "name": "French Martini",
     "category": "Contemporary Classic",
-    "popularity": 82,
+    "popularity": 40,
     "aliases": [],
     "modifiersSupported": [
       "vodka",
@@ -7123,7 +7123,7 @@
     "id": "appletini",
     "name": "Appletini",
     "category": "Contemporary Classic",
-    "popularity": 80,
+    "popularity": 18,
     "aliases": [
       "Apple Martini"
     ],
@@ -7200,7 +7200,7 @@
     "id": "lychee_martini",
     "name": "Lychee Martini",
     "category": "Contemporary Classic",
-    "popularity": 81,
+    "popularity": 94,
     "aliases": [],
     "modifiersSupported": [
       "vodka",
@@ -7275,7 +7275,7 @@
     "id": "chocolate_martini",
     "name": "Chocolate Martini",
     "category": "Contemporary Classic",
-    "popularity": 77,
+    "popularity": 94,
     "aliases": [
       "Chocotini"
     ],
@@ -7352,7 +7352,7 @@
     "id": "pornstar_martini",
     "name": "Pornstar Martini",
     "category": "Contemporary Classic",
-    "popularity": 83,
+    "popularity": 91,
     "aliases": [
       "Passion Fruit Martini"
     ],
@@ -7434,7 +7434,7 @@
     "id": "carajillo",
     "name": "Carajillo",
     "category": "Contemporary Classic",
-    "popularity": 86,
+    "popularity": 32,
     "aliases": [],
     "modifiersSupported": [
       "licor_43",
@@ -7505,7 +7505,7 @@
     "id": "irish_coffee",
     "name": "Irish Coffee",
     "category": "Classic",
-    "popularity": 84,
+    "popularity": 49,
     "aliases": [],
     "modifiersSupported": [
       "whipped_cream",
@@ -7585,7 +7585,7 @@
     "id": "gin_fizz",
     "name": "Gin Fizz",
     "category": "Classic",
-    "popularity": 76,
+    "popularity": 9,
     "aliases": [],
     "modifiersSupported": [
       "egg_white",
@@ -7665,7 +7665,7 @@
     "id": "adios_motherfucker",
     "name": "Adios MF",
     "category": "Highball",
-    "popularity": 81,
+    "popularity": 98,
     "aliases": [
       "AMF"
     ],
@@ -7764,7 +7764,7 @@
     "id": "lynchburg_lemonade",
     "name": "Lynchburg Lemonade",
     "category": "Highball",
-    "popularity": 84,
+    "popularity": 18,
     "aliases": [],
     "modifiersSupported": [
       "tennessee_whiskey",
@@ -7849,7 +7849,7 @@
     "id": "new_york_sour",
     "name": "New York Sour",
     "category": "Sour",
-    "popularity": 82,
+    "popularity": 5,
     "aliases": [],
     "modifiersSupported": [
       "egg_white",
@@ -7929,7 +7929,7 @@
     "id": "gold_rush",
     "name": "Gold Rush",
     "category": "Contemporary Classic",
-    "popularity": 86,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "bourbon",
@@ -8004,7 +8004,7 @@
     "id": "bourbon_smash",
     "name": "Bourbon Smash",
     "category": "Contemporary Classic",
-    "popularity": 80,
+    "popularity": 0,
     "aliases": [
       "Whiskey Smash"
     ],
@@ -8089,7 +8089,7 @@
     "id": "painkiller",
     "name": "Painkiller",
     "category": "Tropical",
-    "popularity": 83,
+    "popularity": 28,
     "aliases": [],
     "modifiersSupported": [
       "dark_rum",
@@ -8172,7 +8172,7 @@
     "id": "bahama_mama",
     "name": "Bahama Mama",
     "category": "Tropical",
-    "popularity": 80,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "dark_rum",
@@ -8265,7 +8265,7 @@
     "id": "blue_hawaiian",
     "name": "Blue Hawaiian",
     "category": "Tropical",
-    "popularity": 80,
+    "popularity": 21,
     "aliases": [],
     "modifiersSupported": [
       "light_rum",
@@ -8348,7 +8348,7 @@
     "id": "blue_lagoon",
     "name": "Blue Lagoon",
     "category": "Highball",
-    "popularity": 82,
+    "popularity": 51,
     "aliases": [],
     "modifiersSupported": [
       "vodka",
@@ -8426,7 +8426,7 @@
     "id": "rum_punch",
     "name": "Rum Punch",
     "category": "Tropical",
-    "popularity": 85,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "dark_rum",
@@ -8514,7 +8514,7 @@
     "id": "sangria",
     "name": "Sangria",
     "category": "Wine Cocktail",
-    "popularity": 90,
+    "popularity": 71,
     "aliases": [
       "Red Sangria"
     ],
@@ -8605,7 +8605,7 @@
     "id": "mimosa",
     "name": "Mimosa",
     "category": "Sparkling",
-    "popularity": 93,
+    "popularity": 70,
     "aliases": [
       "Buck's Fizz"
     ],
@@ -8677,7 +8677,7 @@
     "id": "michelada",
     "name": "Michelada",
     "category": "Beer Cocktail",
-    "popularity": 84,
+    "popularity": 60,
     "aliases": [],
     "modifiersSupported": [
       "mexican_lager",
@@ -8764,7 +8764,7 @@
     "id": "green_tea_shot",
     "name": "Green Tea Shot",
     "category": "Shot",
-    "popularity": 90,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "irish_whiskey",
@@ -8840,7 +8840,7 @@
     "id": "lemon_drop_shot",
     "name": "Lemon Drop Shot",
     "category": "Shot",
-    "popularity": 91,
+    "popularity": 34,
     "aliases": [],
     "modifiersSupported": [
       "sugar_rim",
@@ -8920,7 +8920,7 @@
     "id": "vegas_bomb",
     "name": "Vegas Bomb",
     "category": "Shot",
-    "popularity": 84,
+    "popularity": 64,
     "aliases": [],
     "modifiersSupported": [
       "crown_royal",
@@ -9001,7 +9001,7 @@
     "id": "jagerbomb",
     "name": "Jägerbomb",
     "category": "Shot",
-    "popularity": 86,
+    "popularity": 64,
     "aliases": [
       "Jäger Bomb"
     ],
@@ -9068,7 +9068,7 @@
     "id": "pickleback",
     "name": "Pickleback",
     "category": "Shot",
-    "popularity": 82,
+    "popularity": 8,
     "aliases": [
       "Pickle Back"
     ],
@@ -9140,7 +9140,7 @@
     "id": "kamikaze_shot",
     "name": "Kamikaze Shot",
     "category": "Shot",
-    "popularity": 82,
+    "popularity": 26,
     "aliases": [
       "Kamikaze"
     ],
@@ -9217,7 +9217,7 @@
     "id": "mexican_candy_shot",
     "name": "Mexican Candy Shot",
     "category": "Shot",
-    "popularity": 85,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "blanco_tequila",
@@ -9300,7 +9300,7 @@
     "id": "washington_apple_shot",
     "name": "Washington Apple Shot",
     "category": "Shot",
-    "popularity": 80,
+    "popularity": 0,
     "aliases": [
       "Washington Apple"
     ],
@@ -9377,7 +9377,7 @@
     "id": "white_tea_shot",
     "name": "White Tea Shot",
     "category": "Shot",
-    "popularity": 80,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "vodka",
@@ -9453,7 +9453,7 @@
     "id": "b_52_shot",
     "name": "B-52 Shot",
     "category": "Shot",
-    "popularity": 79,
+    "popularity": 50,
     "aliases": [
       "B-52"
     ],
@@ -9525,7 +9525,7 @@
     "id": "baby_guinness_shot",
     "name": "Baby Guinness Shot",
     "category": "Shot",
-    "popularity": 78,
+    "popularity": 88,
     "aliases": [
       "Baby Guinness"
     ],
@@ -9592,7 +9592,7 @@
     "id": "buttery_nipple",
     "name": "Buttery Nipple",
     "category": "Shot",
-    "popularity": 77,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "butterscotch_schnapps",
@@ -9657,7 +9657,7 @@
     "id": "gummy_bear_shot",
     "name": "Gummy Bear Shot",
     "category": "Shot",
-    "popularity": 79,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "raspberry_vodka",
@@ -9737,7 +9737,7 @@
     "id": "chocolate_cake_shot",
     "name": "Chocolate Cake Shot",
     "category": "Shot",
-    "popularity": 76,
+    "popularity": 0,
     "aliases": [],
     "modifiersSupported": [
       "vanilla_vodka",
@@ -9807,7 +9807,7 @@
     "id": "crown_royal_apple_shot",
     "name": "Crown Royal Apple Shot",
     "category": "Shot",
-    "popularity": 80,
+    "popularity": 0,
     "aliases": [
       "Crown Apple Shot"
     ],
@@ -9874,7 +9874,7 @@
     "id": "tequila_blanco_shot",
     "name": "Blanco Tequila Shot",
     "category": "Shot",
-    "popularity": 88,
+    "popularity": 89,
     "aliases": [
       "Blanco Tequila Shot",
       "Tequila Shot"
@@ -9945,7 +9945,7 @@
     "id": "pacifico_clara",
     "name": "Pacifico Clara",
     "category": "Beer",
-    "popularity": 85,
+    "popularity": 28,
     "aliases": [
       "Pacifico"
     ],
@@ -10014,7 +10014,7 @@
     "id": "coors_banquet",
     "name": "Coors Banquet",
     "category": "Beer",
-    "popularity": 85,
+    "popularity": 59,
     "aliases": [
       "Coors Original",
       "Yellow Jacket"
@@ -10076,7 +10076,7 @@
     "id": "bud_light_lime",
     "name": "Bud Light Lime",
     "category": "Beer",
-    "popularity": 78,
+    "popularity": 67,
     "aliases": [
       "Bud Light Lime-A-Rita",
       "Bud Lime"
@@ -10143,7 +10143,7 @@
     "id": "corona_premier",
     "name": "Corona Premier",
     "category": "Beer",
-    "popularity": 80,
+    "popularity": 82,
     "aliases": [
       "Premier"
     ],
@@ -10212,7 +10212,7 @@
     "id": "modelo_negra",
     "name": "Modelo Negra",
     "category": "Beer",
-    "popularity": 81,
+    "popularity": 57,
     "aliases": [
       "Negra Modelo"
     ],
@@ -10273,7 +10273,7 @@
     "id": "victoria",
     "name": "Victoria",
     "category": "Beer",
-    "popularity": 79,
+    "popularity": 0,
     "aliases": [
       "Cerveza Victoria"
     ],
@@ -10334,7 +10334,7 @@
     "id": "tecate_original",
     "name": "Tecate Original",
     "category": "Beer",
-    "popularity": 78,
+    "popularity": 19,
     "aliases": [
       "Tecate",
       "Tecate Red"
@@ -10404,7 +10404,7 @@
     "id": "heineken_silver",
     "name": "Heineken Silver",
     "category": "Beer",
-    "popularity": 77,
+    "popularity": 75,
     "aliases": [
       "Heineken Silver Lager"
     ],
@@ -10465,7 +10465,7 @@
     "id": "voodoo_ranger_juicy_haze_ipa",
     "name": "Voodoo Ranger Juicy Haze IPA",
     "category": "Beer",
-    "popularity": 83,
+    "popularity": 25,
     "aliases": [
       "Juicy Haze IPA",
       "Voodoo Ranger Hazy IPA"
@@ -10527,7 +10527,7 @@
     "id": "fat_tire",
     "name": "Fat Tire",
     "category": "Beer",
-    "popularity": 78,
+    "popularity": 25,
     "aliases": [
       "Fat Tire Belgian White"
     ],
@@ -10588,7 +10588,7 @@
     "id": "goose_ipa",
     "name": "Goose IPA",
     "category": "Beer",
-    "popularity": 79,
+    "popularity": 13,
     "aliases": [
       "Goose Island IPA"
     ],
@@ -10649,7 +10649,7 @@
     "id": "kona_big_wave_golden_ale",
     "name": "Kona Big Wave Golden Ale",
     "category": "Beer",
-    "popularity": 82,
+    "popularity": 6,
     "aliases": [
       "Big Wave"
     ],
@@ -10710,7 +10710,7 @@
     "id": "bells_two_hearted_ale",
     "name": "Bell's Two Hearted Ale",
     "category": "Beer",
-    "popularity": 80,
+    "popularity": 7,
     "aliases": [
       "Two Hearted",
       "Bell's Two Hearted"
@@ -10772,7 +10772,7 @@
     "id": "elysian_space_dust_ipa",
     "name": "Elysian Space Dust IPA",
     "category": "Beer",
-    "popularity": 81,
+    "popularity": 1,
     "aliases": [
       "Space Dust"
     ],
@@ -10833,7 +10833,7 @@
     "id": "dogfish_head_60_minute_ipa",
     "name": "Dogfish Head 60 Minute IPA",
     "category": "Beer",
-    "popularity": 79,
+    "popularity": 16,
     "aliases": [
       "60 Minute IPA",
       "Dogfish 60 Minute"
@@ -10895,7 +10895,7 @@
     "id": "landshark_lager",
     "name": "Landshark Lager",
     "category": "Beer",
-    "popularity": 75,
+    "popularity": 67,
     "aliases": [
       "LandShark"
     ],
@@ -10964,7 +10964,7 @@
     "id": "champagne",
     "name": "Champagne",
     "category": "Sparkling",
-    "popularity": 89,
+    "popularity": 84,
     "aliases": [
       "Brut Champagne",
       "Bubbly"
@@ -11031,7 +11031,7 @@
     "id": "prosecco",
     "name": "Prosecco",
     "category": "Sparkling",
-    "popularity": 87,
+    "popularity": 84,
     "aliases": [
       "Prosecco DOC",
       "Italian sparkling wine"
@@ -11098,7 +11098,7 @@
     "id": "pinot_grigio",
     "name": "Pinot Grigio",
     "category": "Wine",
-    "popularity": 86,
+    "popularity": 47,
     "aliases": [
       "Pinot Gris"
     ],
@@ -11163,7 +11163,7 @@
     "id": "sauvignon_blanc",
     "name": "Sauvignon Blanc",
     "category": "Wine",
-    "popularity": 84,
+    "popularity": 53,
     "aliases": [
       "Sauv Blanc"
     ],
@@ -11228,7 +11228,7 @@
     "id": "chardonnay",
     "name": "Chardonnay",
     "category": "Wine",
-    "popularity": 88,
+    "popularity": 43,
     "aliases": [],
     "modifiersSupported": [
       "by_the_glass",
@@ -11291,7 +11291,7 @@
     "id": "cabernet_sauvignon",
     "name": "Cabernet Sauvignon",
     "category": "Wine",
-    "popularity": 88,
+    "popularity": 61,
     "aliases": [
       "Cabernet",
       "Cab Sav"
@@ -11357,7 +11357,7 @@
     "id": "pinot_noir",
     "name": "Pinot Noir",
     "category": "Wine",
-    "popularity": 83,
+    "popularity": 58,
     "aliases": [],
     "modifiersSupported": [
       "by_the_glass",
@@ -11420,7 +11420,7 @@
     "id": "rose",
     "name": "Rosé",
     "category": "Wine",
-    "popularity": 86,
+    "popularity": 51,
     "aliases": [
       "Rosé Wine",
       "Rosé"
@@ -11486,7 +11486,7 @@
     "id": "moscato",
     "name": "Moscato",
     "category": "Wine",
-    "popularity": 80,
+    "popularity": 21,
     "aliases": [
       "Moscato d'Asti"
     ],
@@ -11551,7 +11551,7 @@
     "id": "white_claw_black_cherry",
     "name": "White Claw Hard Seltzer Black Cherry",
     "category": "Hard Seltzer",
-    "popularity": 91,
+    "popularity": 46,
     "aliases": [
       "Black Cherry White Claw"
     ],
@@ -11620,7 +11620,7 @@
     "id": "white_claw_mango",
     "name": "White Claw Hard Seltzer Mango",
     "category": "Hard Seltzer",
-    "popularity": 89,
+    "popularity": 46,
     "aliases": [
       "Mango White Claw"
     ],
@@ -11689,7 +11689,7 @@
     "id": "truly_wild_berry",
     "name": "Truly Wild Berry Hard Seltzer",
     "category": "Hard Seltzer",
-    "popularity": 84,
+    "popularity": 1,
     "aliases": [
       "Wild Berry Truly"
     ],
@@ -11758,7 +11758,7 @@
     "id": "high_noon_peach",
     "name": "High Noon Peach Vodka & Soda",
     "category": "Vodka Seltzer",
-    "popularity": 92,
+    "popularity": 24,
     "aliases": [
       "Peach High Noon"
     ],
@@ -11826,7 +11826,7 @@
     "id": "high_noon_pineapple",
     "name": "High Noon Pineapple Vodka & Soda",
     "category": "Vodka Seltzer",
-    "popularity": 91,
+    "popularity": 24,
     "aliases": [
       "Pineapple High Noon"
     ],
@@ -11894,7 +11894,7 @@
     "id": "nutrl_pineapple_vodka_seltzer",
     "name": "NÜTRL Pineapple Vodka Seltzer",
     "category": "Vodka Seltzer",
-    "popularity": 82,
+    "popularity": 0,
     "aliases": [
       "Pineapple NÜTRL",
       "Pineapple NUTRL"
@@ -11964,7 +11964,7 @@
     "id": "topo_chico_hard_seltzer_lime",
     "name": "Topo Chico Hard Seltzer Lime",
     "category": "Hard Seltzer",
-    "popularity": 84,
+    "popularity": 42,
     "aliases": [
       "Topo Chico Tangy Lemon Lime",
       "Topo Chico Lime"
@@ -12034,7 +12034,7 @@
     "id": "twisted_tea_original_hard_iced_tea",
     "name": "Twisted Tea Original Hard Iced Tea",
     "category": "Hard Tea",
-    "popularity": 89,
+    "popularity": 22,
     "aliases": [
       "Twisted Tea Original",
       "Twisted Tea"
@@ -12104,7 +12104,7 @@
     "id": "mikes_hard_lemonade",
     "name": "Mike's Hard Lemonade",
     "category": "Flavored Malt Beverage",
-    "popularity": 85,
+    "popularity": 4,
     "aliases": [
       "Mike's Original Hard Lemonade"
     ],
@@ -12173,7 +12173,7 @@
     "id": "smirnoff_ice_original",
     "name": "Smirnoff Ice Original",
     "category": "Flavored Malt Beverage",
-    "popularity": 80,
+    "popularity": 69,
     "aliases": [
       "Smirnoff Ice"
     ],
@@ -12243,7 +12243,7 @@
     "id": "angry_orchard_crisp_apple",
     "name": "Angry Orchard Crisp Apple",
     "category": "Cider",
-    "popularity": 86,
+    "popularity": 3,
     "aliases": [
       "Angry Orchard",
       "Crisp Apple"
@@ -12313,7 +12313,7 @@
     "id": "the_finnish_long_drink_traditional_citrus",
     "name": "The Finnish Long Drink Traditional Citrus",
     "category": "RTD",
-    "popularity": 85,
+    "popularity": 35,
     "aliases": [
       "The Long Drink",
       "Finnish Long Drink Traditional"
@@ -12383,7 +12383,7 @@
     "id": "surfside_iced_tea_vodka",
     "name": "Surfside Iced Tea + Vodka",
     "category": "RTD",
-    "popularity": 87,
+    "popularity": 0,
     "aliases": [
       "Surfside Iced Tea + Vodka",
       "Surfside Tea Vodka"
@@ -12453,7 +12453,7 @@
     "id": "cutwater_lime_margarita",
     "name": "Cutwater Lime Margarita",
     "category": "RTD",
-    "popularity": 82,
+    "popularity": 0,
     "aliases": [
       "Cutwater Lime Margarita",
       "Cutwater Margarita"
@@ -12524,7 +12524,7 @@
     "id": "shirley_temple",
     "name": "Shirley Temple",
     "category": "Non-Alcoholic",
-    "popularity": 86,
+    "popularity": 82,
     "aliases": [
       "Shirley Temple Mocktail",
       "Shirley Temple Soda"
@@ -12610,7 +12610,7 @@
     "id": "roy_rogers",
     "name": "Roy Rogers",
     "category": "Non-Alcoholic",
-    "popularity": 78,
+    "popularity": 32,
     "aliases": [
       "Roy Rogers Mocktail"
     ],
@@ -12695,7 +12695,7 @@
     "id": "virgin_mojito",
     "name": "Virgin Mojito",
     "category": "Non-Alcoholic",
-    "popularity": 84,
+    "popularity": 86,
     "aliases": [
       "Nojito",
       "Mojito Mocktail"
@@ -12786,7 +12786,7 @@
     "id": "heineken_0_0",
     "name": "Heineken 0.0",
     "category": "Non-Alcoholic Beer",
-    "popularity": 82,
+    "popularity": 75,
     "aliases": [
       "Heineken Zero Zero",
       "Heineken Non-Alcoholic"
@@ -12848,7 +12848,7 @@
     "id": "athletic_run_wild_non_alcoholic_ipa",
     "name": "Athletic Brewing Run Wild IPA",
     "category": "Non-Alcoholic Beer",
-    "popularity": 80,
+    "popularity": 11,
     "aliases": [
       "Athletic Run Wild",
       "Run Wild IPA"
