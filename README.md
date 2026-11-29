@@ -80,3 +80,64 @@ it fails if the PR deletes, modifies, renames or changes the type of any existin
 under `docs/img/` (direct pushes to `main` are not checked). Never edit
 `docs/v1/drinks.json` by hand, and never delete `docs/.nojekyll`; `check:site` fails on
 both.
+
+## Drink popularity scores
+
+Each drink's `popularity` is derived from public pageview data instead of being hand-assigned,
+and the run behind the current values is checked in as an auditable record:
+[`data/popularity/en-wikipedia-2025-11_2026-10.json`](data/popularity/en-wikipedia-2025-11_2026-10.json).
+It holds the exact request, the period, and the article, view count and score for every drink.
+
+- **Source**: the [Wikimedia Pageviews API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
+  (`en.wikipedia`, `all-access`, `user` agents), read from
+  `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{article}/monthly/{start}/{end}`.
+  Articles are [English Wikipedia](https://en.wikipedia.org) pages.
+- **Window**: 2025-11-01 to 2026-10-31.
+- **Metric**: total pageviews of the article mapped to the drink over that window. An article
+  whose history is shorter than twelve months is not comparable with a full year, so the drink
+  stays unrated.
+- **Score**: percentile rank 1-100 among the scored drinks in this catalog:
+  `clamp(1..100, round(100 * (less + 0.5 * equal) / scoredDrinks))`, where `less` and `equal`
+  count scored drinks with fewer or equal views. Ties share a score.
+- **Zero means unrated**: `0` is the app's sentinel for "no popularity data" (`hasPopularity`
+  requires a value above `0`), so the app hides the popularity badge for those drinks.
+
+### Which article scores which drink
+
+1. The drink's own article when it has one, e.g. `old_fashioned` -> `Old fashioned (cocktail)`.
+2. Otherwise the closest documented article for the brand, brewer, grape or drink family,
+   recorded in that drink's `note` in the snapshot, e.g. `adios_motherfucker` ->
+   `Long Island iced tea`.
+3. Otherwise `null`, which leaves the drink at `0`. 20 of the 177 drinks were unrated when this
+   snapshot was taken; the snapshot lists all of them.
+
+Brand-level articles are intentional: every flavor or SKU of one brand maps to the same article
+and therefore shares a score (the Martini variants share `Martini (cocktail)`). A drink without a
+defensible article stays `0` instead of borrowing an unrelated one.
+
+### Recomputing and adding a drink
+
+`scripts/popularity.mjs` re-fetches every mapped article and recomputes the scores from scratch
+(Node 20+, built-in `fetch`, no dependencies):
+
+```sh
+node scripts/popularity.mjs           # dry run: prints any drift, exits 1 on a mismatch
+node scripts/popularity.mjs --write   # update drinks.json and refresh the snapshot record
+npm run build:site                    # regenerate docs/v1/drinks.json
+npm run check:site                    # offline site check
+```
+
+The dry run exits non-zero when `drinks.json`, the snapshot, or both disagree with the fetched
+counts. The script writes only `drinks.json` and the snapshot; it never touches `docs/`, which is
+why `npm run build:site` follows it. To score a new drink, pick its article and add an entry
+such as `{ "id": "new_drink", "article": "Article title", "note": null }` to the snapshot's
+`drinks` array (`article: null` when there is no defensible article); `--write` fills in the
+views, months and score, and the dry run reports the new mapping until you run it.
+
+### Limitations
+
+Pageviews measure encyclopedic attention, not bar orders or retail sales. A brand-level article
+flattens the differences between its flavors and SKUs, and low-traffic articles are noisy from
+month to month. A sales-based source such as NIQ/CGA on-premise data would be a better
+popularity signal if it ever becomes available; until then pageviews are the most defensible
+public proxy this catalog can cite.
