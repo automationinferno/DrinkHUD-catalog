@@ -9,6 +9,8 @@
     "end": "2026-10-31"
   },
   "retrieved": "2026-11-29",
+  "applied": false,
+  "status": "Evaluated, not applied: the catalog publishes popularity 0 for every drink. This snapshot is the reference for a future decision.",
   "metric": "total pageviews over the period",
   "scoringRule": "Percentile rank among scored catalog drinks: clamp(1..100, round(100 * (less + 0.5 * equal) / scoredDrinks)), where less/equal count scored drinks with fewer/equal views, so ties share a score. 0 = unrated: no usable article (article null) or a history shorter than 12 months.",
   "scoredDrinks": 157,
