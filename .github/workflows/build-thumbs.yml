@@ -6,7 +6,7 @@ permissions:
   contents: write
 jobs:
   thumbs:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, homelab-arm64]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
